@@ -1,0 +1,11 @@
+# Shared, reproducible hyperparameters (mirrors src/train_ultralytics.py).
+imgsz: 640
+epochs: 50
+batch: 16
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+cos_lr: true
+warmup_epochs: 3
+deterministic: true
+seed: 0
